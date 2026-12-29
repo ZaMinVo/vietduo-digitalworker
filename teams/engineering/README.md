@@ -10,6 +10,14 @@ A balanced five-person product engineering team for taking a change from idea to
 - **Rigel — QA and Release Engineer:** owns reproduction, risk-based testing, and release readiness.
 - **Kestrel — DevOps and Security Engineer:** owns builds, deployments, environment parity, and secrets hygiene.
 
+## How it works
+
+1. Ada sizes the request, writes the plan and waits for your approval. No code comes first.
+2. Each task has one owner, who reports `DONE`, `NEEDS_INFO` or `BLOCKED` with real command results.
+3. Ada ends with Ready, Ready with conditions or Not ready. You approve the merge and the release.
+
+Plans, decisions and release checks are saved in the project's `docs/`. The playbooks also start on Vietnamese phrases.
+
 ## Included skills
 
 - **Architecture Decision:** records a focused technical decision and its tradeoffs.
