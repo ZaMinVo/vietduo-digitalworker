@@ -2,7 +2,7 @@
   "format": "vietduo.team",
   "version": 1,
   "team": {
-    "name": "Ship Software Safely",
+    "name": "Engineering Team",
     "description": "A five-agent product engineering crew that inspects the existing system, separates ownership, protects backend, interface and deployment boundaries, debugs from root cause, and verifies the result before calling it shipped.",
     "members": [
       {

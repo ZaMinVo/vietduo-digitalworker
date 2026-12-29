@@ -2,7 +2,7 @@
 botmrr: 2
 id: engineering
 release: 1.3.0
-name: Ship Software Safely
+name: Engineering Team
 tagline: Turn a product change into a scoped plan, reviewed implementation, and release decision.
 summary: A five-agent product engineering crew that inspects the existing system, separates ownership, protects backend, interface and deployment boundaries, debugs from root cause, and verifies the result before calling it shipped.
 category: Engineering
@@ -193,7 +193,7 @@ examples:
     output: Ada writes the use cases and the contract from the full paper, gets the owner's approval of both, then hands the method to Lin, the product to Pixel and the package to Kestrel. Rigel checks the frozen version against the paper, every use case and every request. The owner gets an app, a table of paper numbers against measured numbers, and a plain list of what was not reproduced.
 ---
 
-# Ship Software Safely
+# Engineering Team
 
 Turn a product change into a scoped plan, reviewed implementation, and release decision.
 
