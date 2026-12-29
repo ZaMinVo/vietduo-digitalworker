@@ -202,31 +202,31 @@
       "avatars": [
         {
           "key": "ada",
-          "name": "Ada",
+          "name": "Huy",
           "color": "purple",
           "mascotExpression": "focused"
         },
         {
           "key": "lin",
-          "name": "Lin",
+          "name": "Hùng",
           "color": "green",
           "mascotExpression": "thinking"
         },
         {
           "key": "pixel",
-          "name": "Pixel",
+          "name": "Trang",
           "color": "cyan",
           "mascotExpression": "happy"
         },
         {
           "key": "rigel",
-          "name": "Rigel",
+          "name": "Bảo",
           "color": "orange",
           "mascotExpression": "curious"
         },
         {
           "key": "kestrel",
-          "name": "Kestrel",
+          "name": "An",
           "color": "pink",
           "mascotExpression": "focused"
         }
